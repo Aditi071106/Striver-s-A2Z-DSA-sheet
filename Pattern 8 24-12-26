@@ -1,0 +1,47 @@
+Given an integer n. You need to recreate the pattern given below for any value of N. Let's say for N = 5, the pattern should look like as below:
+
+*********
+ *******
+  *****
+   ***
+    *
+
+#include <iostream>
+using namespace std;
+
+void print(int n)
+{
+    for(int i = 1; i <= n; i++)
+    {
+        // Left spaces
+        for(int j = 1; j <= i-1; j++)
+        {
+            cout << " ";
+        }
+
+        // Stars
+        for(int j = 1; j <= 2*n-1; j++)
+        {
+            cout << "*";
+        }
+
+        // Right spaces
+        for(int j = 1; j <= i-1; j++)
+        {
+            cout << " ";
+        }
+
+        cout << endl;
+        n--;
+    }
+}
+
+int main()
+{
+    int n;
+    cin >> n;
+
+    print(n);
+
+    return 0;
+}
