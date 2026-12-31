@@ -1,0 +1,58 @@
+Given an integer n. You need to recreate the pattern given below for any value of N. Let's say for N = 5, the pattern should look like as below:
+
+5 5 5 5 5 5 5 5 5 
+5 4 4 4 4 4 4 4 5 
+5 4 3 3 3 3 3 4 5 
+5 4 3 2 2 2 3 4 5 
+5 4 3 2 1 2 3 4 5 
+5 4 3 2 2 2 3 4 5 
+5 4 3 3 3 3 3 4 5 
+5 4 4 4 4 4 4 4 5 
+5 5 5 5 5 5 5 5 5
+include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cin >> n;
+    for(int i=1; i<=n; i++)
+    {
+        // Left side
+        for(int j=n; j>=n-i+2; j--)
+        {
+            cout << j << " ";
+        }
+        for(int j=1; j<=2*(n-i)+1; j++)
+        {
+            cout << n-i+1 << " ";
+        }
+        for(int j=n-i+2; j<=n; j++)
+        {
+            cout << j << " ";
+        }
+
+        cout << endl;
+    }
+    for(int i=n-1; i>=1; i--)
+    {
+
+        for(int j=n; j>=n-i+2; j--)
+        {
+            cout << j << " ";
+        }
+        for(int j=1; j<=2*(n-i)+1; j++)
+        {
+            cout << n-i+1 << " ";
+        }
+
+        for(int j=n-i+2; j<=n; j++)
+        {
+            cout << j << " ";
+        }
+
+        cout << endl;
+    }
+
+    return 0;
+}
