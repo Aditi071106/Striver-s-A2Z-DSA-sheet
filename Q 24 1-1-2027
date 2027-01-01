@@ -1,0 +1,26 @@
+You are given an integer n. You need to return the number of odd digits present in the number.
+
+The number will have no leading zeroes, except when the number is 0 itself.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cin>>n;
+    int odd=0;
+    int even=0;
+    int mod;
+    while(n!=0){
+      mod=n%10;
+      if(mod%2!=0){
+          odd++;
+      }
+      else{
+          even++;
+      }
+      n=n/10;
+    }
+    cout<<"The number of odd digits are"<<odd;
+}
