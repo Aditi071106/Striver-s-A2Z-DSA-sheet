@@ -1,0 +1,26 @@
+You are given an integer n. You need to check whether the number is a palindrome number or not. Return true if it's a palindrome number, otherwise return false.
+
+A palindrome number is a number which reads the same both left to right and right to left.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cin>>n;
+    int oldn= n;
+    int digit;
+    int num=0;
+    while(n!=0){
+        digit=n%10;
+        num=num*10+digit;
+        n=n/10;
+    }
+    if(oldn==num){
+        cout<<"The number is a palindrome:";
+    }
+    else{
+        cout<<"The numebr is not a palindrome:";
+    }
+}
